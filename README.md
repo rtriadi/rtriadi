@@ -1,9 +1,9 @@
-<picture>
+﻿<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Nurain Adam — Web Developer" width="100%">
+  <img src="assets/banner-light.svg" alt="Rahmat Triadi — Web Developer" width="100%">
 </picture>
 
-## Halo, saya Nurain Adam
+## Halo, saya Rahmat Triadi
 
 Web developer di Gorontalo yang membangun aplikasi web dari backend sampai frontend. Sehari-hari banyak bekerja dengan PHP/Laravel, CodeIgniter, dan Vue/TypeScript untuk sistem informasi, CMS, dan portal internal.
 
